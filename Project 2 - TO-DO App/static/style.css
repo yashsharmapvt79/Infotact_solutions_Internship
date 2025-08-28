@@ -1,0 +1,14 @@
+.completed {
+    background-color: #e9ecef !important;
+    color: #6c757d !important;
+    text-decoration: line-through;
+}
+.list-group-item {
+    transition: all 0.2s ease-in-out;
+}
+.list-group-item:hover {
+    background-color: #f8f9fa;
+}
+.btn {
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
